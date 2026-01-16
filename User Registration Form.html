@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 40%;
+            margin: 40px auto;
+            background-color: #90ee90; /* Light green background */
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+            border: 1px solid #5cb85c;
+        }
+        .title {
+            background-color: #000;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 95%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .gender {
+            margin-top: 5px;
+        }
+        select {
+            padding: 5px;
+            border-radius: 5px;
+            margin-top: 5px;
+            margin-right: 5px;
+        }
+        .buttons {
+            margin-top: 15px;
+            text-align: center;
+        }
+        button {
+            padding: 8px 18px;
+            margin: 5px;
+            font-size: 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .signup {
+            background-color: #5cb85c;
+            color: white;
+        }
+        .signup:hover {
+            background-color: #4cae4c;
+        }
+        .reset {
+            background-color: #d9534f;
+            color: white;
+        }
+        .reset:hover {
+            background-color: #c9302c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">UserRegistrationForm</div>
+        <form>
+            <label>First Name:</label>
+            <input type="text" name="fname" required>
+
+            <label>Last Name:</label>
+            <input type="text" name="lname" required>
+
+            <label>Your Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Username:</label>
+            <input type="text" name="username" required>
+
+            <label>Choose a Password:</label>
+            <input type="password" name="password" required>
+
+            <label>Re-enter Password:</label>
+            <input type="password" name="repassword" required>
+
+            <label>Gender:</label>
+            <div class="gender">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+
+            <label>Birthday:</label>
+            <select name="month">
+                <option>Month</option>
+                <option>Jan</option>
+                <option>Feb</option>
+                <option>Mar</option>
+                <option>Apr</option>
+                <option>May</option>
+                <option>Jun</option>
+                <option>Jul</option>
+                <option>Aug</option>
+                <option>Sep</option>
+                <option>Oct</option>
+                <option>Nov</option>
+                <option>Dec</option>
+            </select>
+            <select name="day">
+                <option>Day</option>
+                <!-- Days -->
+                <script>
+                    for(let i=1; i<=31; i++){
+                        document.write(`<option>${i}</option>`);
+                    }
+                </script>
+            </select>
+            <select name="year">
+                <option>Year</option>
+                <script>
+                    for(let y=2025; y>=1950; y--){
+                        document.write(`<option>${y}</option>`);
+                    }
+                </script>
+            </select>
+
+            <div class="buttons">
+                <button class="signup" type="submit">Sign Up</button>
+                <button class="reset" type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
